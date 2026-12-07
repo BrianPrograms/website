@@ -260,6 +260,15 @@ h1 {
   font-size: 13px;
 }
 
+.project-demo { margin-top: 12px; }
+.project-demo summary { cursor: pointer; }
+.assembly-video { display: block; width: 100%; height: auto; margin-top: 16px; background: black; }
+
+.demo-clips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; margin-top: 16px; }
+.demo-clips figure { margin: 0; }
+.demo-clips figcaption { margin-bottom: 6px; font-weight: 600; }
+.demo-clips video { display: block; width: 100%; height: auto; background: black; }
+
 .card-actions { margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
 
 .contact-row {

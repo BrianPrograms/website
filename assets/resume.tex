@@ -1,0 +1,92 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{adjustbox}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{nosep,topsep=1pt,leftmargin=14pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\newcommand{\entry}[2]{\par\addvspace{3pt}\textbf{#1}\hfill #2\par}
+
+\begin{document}
+\begin{adjustbox}{max totalsize={\linewidth}{0.99\textheight},center}
+\begin{minipage}{\linewidth}
+\begin{center}
+    {\Large \textbf{Brian Nguyen}}\\
+    UNSW Engineering (Honours) Robotics \& Mechatronics / Computer Science \quad$\cdot$\quad Graduating 2027\\
+    \href{mailto:contact@brians-projects.com}{contact@brians-projects.com} \quad
+    \href{https://brians-projects.com}{brians-projects.com} \quad
+    \href{https://github.com/BrianPrograms}{GitHub} \quad
+    \href{https://www.linkedin.com/in/briannguyenau}{LinkedIn}
+\end{center}
+
+Robotics and Computer Science student at UNSW with a foundation in control systems, state estimation and distributed software. Experienced in planning motion for industrial robot arms, evaluating multimodal AI and deploying real-time web applications. Interested in robotics, autonomy and systems-level engineering roles.
+
+\section*{Education}
+\textbf{University of New South Wales (UNSW)} \hfill 2023 -- 2027 \\
+Bachelor of Engineering (Honours) Robotics \& Mechatronics (MTRNAH) \\
+Bachelor of Computer Science
+
+\vspace{4pt}
+\textbf{Relevant Coursework} \\
+Control Systems, State Estimation (Kalman/EKF), Model Predictive Control, Sensor Fusion, \\
+Data Structures \& Algorithms, Object-Oriented Design, Software Engineering, Algorithm Design \& Complexity
+
+\section*{Technical Projects}
+\entry{DuploBot -- Vision-Guided Robotic Assembly}{Sep -- Nov 2026}
+\begin{itemize}
+    \item Developed motion planning for a team-built UR5e robot that located loose DUPLO bricks with a wrist camera and assembled a 12-brick structure from a digital model.
+    \item Modelled the arm and toolhead in MoveIt 2, implemented the motion server and built a web dashboard and RViz2 views to monitor pickups and placements.
+\end{itemize}
+\entry{EchoFeed -- Audio Description for Blind and Low-Vision Viewers}{Sep -- Nov 2026}
+\begin{itemize}
+    \item Built a Python and FFmpeg prototype that compares video frames with supplied audio context and inserts spoken descriptions of visual details missing from the soundtrack.
+    \item Validated the solo project with 129 automated tests and presented the product to industry professionals.
+\end{itemize}
+\entry{Make 10 -- Daily Arithmetic Puzzle}{Aug -- Sep 2026}
+\begin{itemize}
+    \item Created a daily browser puzzle in which players combine four digits in order to make exactly 10.
+    \item Built a solver using exact fractions and a playable archive that saves attempts and unlocks a puzzle each day on Sydney time.
+\end{itemize}
+\entry{Commander Chaos Draft -- Asynchronous Web App}{Apr -- May 2026}
+\begin{itemize}
+    \item Built an asynchronous Magic: The Gathering app that generates random card pools and lets players take turns drafting a deck.
+    \item Used Cloudflare Pages Functions and D1 to save picks and resolve duplicate commander selections, so players could rejoin a draft with a room code.
+\end{itemize}
+\entry{X-O RNG -- Multiplayer WebSocket Game}{Jan -- Feb 2026}
+\begin{itemize}
+    \item Created a multiplayer tic-tac-toe variant where each move can place an X, place an O or leave the square blank.
+    \item Built a Node.js WebSocket server that validates moves and keeps the board and scores in sync for players and spectators.
+\end{itemize}
+\entry{Cloud-Deployed Discord AI Assistant}{Sep 2025 -- Sep 2026}
+\begin{itemize}
+    \item Built a conversational Discord bot that remembers earlier exchanges with each user and can answer questions using web search.
+    \item Integrated an LLM API with conversation summarisation and tool routing, and deployed the bot on Railway with rate limits and cooldowns.
+\end{itemize}
+
+\section*{Technical Skills}
+\textbf{Programming:} C/C++, Python, JavaScript (Node.js), MATLAB\\
+\textbf{Robotics:} ROS 2, MoveIt 2, RViz2, motion planning, URDF/SRDF modelling\\
+\textbf{Control:} Feedback control, state estimation (Kalman/EKF), sensor fusion, model predictive control concepts\\
+\textbf{AI \& Evaluation:} Multimodal AI, LLM APIs, benchmark design, automated regression testing, FFmpeg\\
+\textbf{Web \& Deployment:} WebSockets, REST APIs, Cloudflare Pages Functions, D1, Railway, Google Cloud, Git\\
+\textbf{CAD \& Fabrication:} SolidWorks, CAD modelling, machining fundamentals, soldering, hardware prototyping
+
+\section*{Experience}
+\entry{Deverall Park Tennis Courts -- Manager}{Dec 2022 -- Feb 2023}
+\begin{itemize}
+    \item Managed bookings, financial reconciliation, and operational reporting to Canterbury Bankstown Tennis Association
+    \item Coordinated daily operations and supervised scheduling
+\end{itemize}
+\entry{AIE Work Experience -- Unity/Blender}{2020}
+\begin{itemize}
+    \item Developed 3D models in Blender and implemented gameplay systems in Unity
+    \item Gained experience in interactive system design and software-driven simulation environments
+\end{itemize}
+\end{minipage}
+\end{adjustbox}
+\end{document}

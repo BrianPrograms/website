@@ -33,7 +33,7 @@
         </p>
 
         <p class="summary">
-          I am a UNSW Engineering (Honours) Robotics & Mechatronics / Computer Science student focused on control systems, estimation, and distributed software. I build and deploy reliable systems that integrate hardware, real-time communication, and cloud infrastructure.
+          I study Robotics &amp; Mechatronics Engineering (Honours) and Computer Science at UNSW, with a focus on control systems, state estimation and distributed software. I build and deploy systems that connect hardware, real-time communication and cloud infrastructure. My work also spans robot motion planning and AI for accessibility.
         </p>
 
         <div class="hero-actions">
@@ -56,16 +56,17 @@
           <h2>Focus</h2>
           <ul>
             <li>Control systems & state estimation</li>
-            <li>Robotics sensing & sensor fusion</li>
-            <li>Software engineering & deployed systems</li>
+            <li>Robot motion planning &amp; sensing</li>
+            <li>Accessible software &amp; multimodal AI</li>
           </ul>
         </div>
 
         <div class="info-card">
           <h2>Tooling</h2>
           <ul>
-            <li>C/C++, JavaScript, Node.js</li>
-            <li>MATLAB, SolidWorks</li>
+            <li>Python, C/C++, JavaScript, Node.js</li>
+            <li>ROS 2, MoveIt 2, RViz2</li>
+            <li>MATLAB, SolidWorks, FFmpeg</li>
             <li>Docker, PM2, CI/CD</li>
             <li>Cloudflare Pages, D1, Render</li>
             <li>Git/GitHub, VS Code</li>
@@ -85,10 +86,10 @@
             <span class="pill">Discrete-time control</span>
             <span class="pill">State estimation (Kalman/EKF)</span>
             <span class="pill">Sensor fusion</span>
-            <span class="pill">Modeling & simulation</span>
+            <span class="pill">Robot modelling &amp; simulation</span>
             <span class="pill">MPC & optimisation</span>
             <span class="pill">Interfacing sensors/actuators</span>
-            <span class="pill">Systems integration</span>
+            <span class="pill">Robot motion planning</span>
           </div>
         </div>
 
@@ -101,8 +102,8 @@
             <span class="pill">WebSockets (real-time systems)</span>
             <span class="pill">RESTful APIs</span>
             <span class="pill">LLM API integration</span>
-            <span class="pill">Prompt engineering & tool routing</span>
-            <span class="pill">Session/context management</span>
+            <span class="pill">Multimodal inputs &amp; narration planning</span>
+            <span class="pill">Benchmark design &amp; regression testing</span>
             <span class="pill">Rate limiting & resilience</span>
             <span class="pill">Docker & PM2 process management</span>
             <span class="pill">Cloud deployment (GCP, Render, Railway)</span>
@@ -131,7 +132,7 @@
           <div class="pill-grid">
             <span class="pill">Requirements & stakeholder analysis</span>
             <span class="pill">Design validation</span>
-            <span class="pill">Teamwork & communication</span>
+            <span class="pill">Technical presentations to industry audiences</span>
             <span class="pill">Project management</span>
             <span class="pill">Ethics & constraints</span>
           </div>
@@ -162,7 +163,7 @@
             <ul>
               <li><strong>MTRN2500</strong> — C++ OOP; hardware interfacing; MATLAB-based modelling.</li>
               <li><strong>MTRN3500</strong> — DAQ systems, sensor integration (IMU/GPS/encoders), IPC and data flow.</li>
-              <li><strong>Capability:</strong> integrating sensors, actuators, and computation into working systems.</li>
+              <li><strong>MTRN4231</strong> - configured MoveIt 2 for a UR5e and its toolhead, and visualised planned and executed motion in RViz2.</li>
             </ul>
           </div>
 
@@ -181,7 +182,7 @@
             <ul>
               <li><strong>DESN1000/2000/3000</strong> — stakeholder-driven design, validation, professional communication.</li>
               <li><strong>Projects</strong> — cloud-deployed systems with logging, iteration, and real users.</li>
-              <li><strong>Strength:</strong> converting theory into reliable, production-grade implementations.</li>
+              <li><strong>COMP3110</strong> - built and evaluated EchoFeed against reference narration decisions and presented the prototype to industry professionals.</li>
             </ul>
           </div>
         </div>
@@ -194,34 +195,70 @@
       <section class="section" id="projects">
         <div class="section-head">
           <h2>Projects</h2>
-          <p class="muted">Selected builds with a focus on deployability and engineering clarity.</p>
+          <p class="muted">Architecture overview and screenshots available upon request.</p>
         </div>
 
         <ul class="card-list">
+          <li class="card">
+            <div class="card-top">
+              <h3 class="card-title">DuploBot</h3>
+              <span class="tag">Robotics · ROS 2</span>
+            </div>
+            <p>Our team built a system that turns a digital model into a physical DUPLO structure. In our lab demonstration, a UR5e robot arm used its wrist camera to locate loose bricks and assemble a 12-brick structure.</p>
+            <p class="meta">Built on ROS 2 Humble. I developed the MoveIt 2 motion planner configuration and motion server, modelled the arm and toolhead, and built the web dashboard and RViz views we used to monitor each pickup and placement.</p>
+            <details class="project-demo">
+              <summary class="btn small primary">Watch the DuploBot timelapse</summary>
+              <video class="assembly-video" controls playsinline preload="none" width="1920" height="1080" aria-label="DuploBot assembling a DUPLO structure">
+                <source src="/assets/duplobot/timelapse.mp4" type="video/mp4">
+              </video>
+            </details>
+          </li>
+
+          <li class="card">
+            <div class="card-top">
+              <h3 class="card-title">EchoFeed</h3>
+              <span class="tag">Accessibility · Multimodal AI</span>
+            </div>
+            <p>I built EchoFeed to describe visual details that blind and low-vision viewers could otherwise miss. It compares video frames with a supplied account of the soundtrack, then pauses playback to narrate important actions the audio leaves out.</p>
+            <p>I developed and tested the prototype as a solo project and presented it to an audience of industry professionals.</p>
+            <p class="meta">Built with Python and FFmpeg. The pipeline selects visual details for narration, synthesises speech and inserts it into the video while preserving the original soundtrack. I checked the pipeline with 129 automated tests.</p>
+            <details class="project-demo">
+              <summary class="btn small primary">Watch the EchoFeed demo</summary>
+              <div class="demo-clips">
+                <figure>
+                  <figcaption>Original audio · black screen</figcaption>
+                  <video controls playsinline preload="none" width="1280" height="592" aria-label="Original audio · black screen">
+                    <source src="/assets/echofeed/original-audio.mp4" type="video/mp4">
+                    <track kind="captions" src="/assets/echofeed/original.vtt" srclang="en" label="English">
+                  </video>
+                </figure>
+                <figure>
+                  <figcaption>EchoFeed narration · black screen</figcaption>
+                  <video controls playsinline preload="none" width="1280" height="592" aria-label="EchoFeed narration · black screen">
+                    <source src="/assets/echofeed/narrated-audio.mp4" type="video/mp4">
+                    <track kind="captions" src="/assets/echofeed/narrated.vtt" srclang="en" label="English">
+                  </video>
+                </figure>
+                <figure>
+                  <figcaption>EchoFeed narration · full video</figcaption>
+                  <video controls playsinline preload="none" width="1280" height="592" aria-label="EchoFeed narration · full video">
+                    <source src="/assets/echofeed/narrated-video.mp4" type="video/mp4">
+                    <track kind="captions" src="/assets/echofeed/narrated.vtt" srclang="en" label="English">
+                  </video>
+                </figure>
+              </div>
+            </details>
+          </li>
+
           <li class="card">
             <div class="card-top">
               <a class="card-title" href="/projects/make-10/">Make 10</a>
               <span class="tag">Web • Daily Puzzle</span>
             </div>
             <p>A daily arithmetic puzzle. Use four fixed digits in order and basic operations to make exactly 10.</p>
+            <p class="meta">A JavaScript solver checks expressions using exact fractions. The daily puzzle follows Sydney time, and a calendar lets players revisit earlier puzzles.</p>
             <div class="card-actions">
               <a class="btn small primary" href="/projects/make-10/">Play Make 10</a>
-            </div>
-          </li>
-
-          <li class="card">
-            <div class="card-top">
-              <a class="card-title" href="projects/xorng/">X-O RNG</a>
-              <span class="tag">Web • Multiplayer</span>
-            </div>
-            <p>
-              A Tic-Tac-Toe variant where each click randomly becomes X, O, or remains blank.
-              Includes online multiplayer via WebSockets, room codes, spectators, and a round scoreboard.
-            </p>
-            <div class="card-actions">
-              <!-- Enable when availale -->
-              <a class="btn small disabled" href="#" aria-disabled="true" tabindex="-1">Case study (soon)</a>
-              <a class="btn small primary" href="projects/xorng/">Live Demo</a>
             </div>
           </li>
 
@@ -243,8 +280,22 @@
             </p>
 
             <div class="card-actions">
-              <a class="btn small disabled" href="#" aria-disabled="true" tabindex="-1">Case study (soon)</a>
-              <a class="btn small primary" href="projects/commander-draft/">Live Demo</a>
+              <a class="btn small primary" href="projects/commander-draft/">Play Commander Chaos Draft</a>
+            </div>
+          </li>
+
+          <li class="card">
+            <div class="card-top">
+              <a class="card-title" href="projects/xorng/">X-O RNG</a>
+              <span class="tag">Web • Multiplayer</span>
+            </div>
+            <p>
+              A Tic-Tac-Toe variant where each click randomly becomes X, O, or remains blank.
+              Players can share a room code, watch as spectators and keep score across rounds.
+            </p>
+            <p class="meta">A Node.js server uses WebSockets to keep the board and scoreboard in sync for players and spectators.</p>
+            <div class="card-actions">
+              <a class="btn small primary" href="projects/xorng/">Play X-O RNG</a>
             </div>
           </li>
 
@@ -260,13 +311,8 @@
               Hosted on Google Cloud Compute Engine with PM2 process management, environment-based
               configuration, logging, and deployment updates through Git/GitHub.
             </p>
-            <p class="meta">
-              Not directly “click-to-open” (runs inside Discord). Architecture overview and screenshots available upon request.
-            </p>
             <div class="card-actions">
-              <!-- Enable when availale -->
-              <a class="btn small disabled" href="#" aria-disabled="true" tabindex="-1">Case study (soon)</a>
-              <a class="btn small" href="https://github.com/BrianPrograms/discord-bot" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn small primary" href="https://github.com/BrianPrograms/discord-bot" target="_blank" rel="noreferrer">View source on GitHub</a>
             </div>
           </li>
         </ul>
